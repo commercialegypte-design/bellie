@@ -1,0 +1,109 @@
+# 🤖 PROMPT POUR L'IA - À COPIER-COLLER
+
+**Copie ce texte et colle-le dans ChatGPT ou Claude :**
+
+================================================================
+
+Je suis TOTALEMENT DÉBUTANT et j'ai besoin d'aide pour corriger mon GitHub.
+
+MON PROBLÈME :
+J'ai uploadé tous mes fichiers Next.js sur GitHub mais ILS SONT À LA RACINE.
+Tous les fichiers sont mélangés au lieu d'être dans leurs dossiers.
+
+SITUATION ACTUELLE :
+Mon repo : https://github.com/commercialegypte-design/site-paiement-complet
+
+Tous mes fichiers sont à la racine :
+- layout.tsx (devrait être dans app/)
+- page.tsx (devrait être dans app/client/payer-devis/)
+- Alert.tsx (devrait être dans components/ui/)
+- route.ts (devrait être dans app/api/pay-quote/)
+- etc.
+
+CE QUE JE VEUX :
+1. SUPPRIMER tous ces fichiers mal placés sur GitHub
+2. Installer GitHub Desktop
+3. Créer la BONNE structure de dossiers
+4. Uploader correctement avec GitHub Desktop
+
+LA BONNE STRUCTURE DOIT ÊTRE :
+```
+site-paiement-complet/
+├── app/
+│   ├── layout.tsx
+│   ├── globals.css
+│   ├── api/
+│   │   ├── pay-quote/
+│   │   │   └── route.ts
+│   │   └── mollie-webhook/
+│   │       └── route.ts
+│   └── client/
+│       ├── payer-devis/
+│       │   └── page.tsx
+│       └── payment-result/
+│           └── page.tsx
+├── components/
+│   └── ui/
+│       ├── Alert.tsx
+│       ├── Button.tsx
+│       ├── Card.tsx
+│       ├── Input.tsx
+│       └── Logo.tsx
+├── lib/
+│   ├── db/
+│   │   ├── prisma.ts
+│   │   └── quotes.ts
+│   ├── mollie/
+│   │   └── client.ts
+│   ├── validation/
+│   │   └── schemas.ts
+│   └── logging/
+│       └── logger.ts
+├── prisma/
+│   ├── schema.prisma
+│   └── seed.ts
+├── public/
+│   └── logo-eonite.png
+├── types/
+│   └── quote.ts
+└── package.json
+```
+
+J'AI :
+- Un ZIP avec tous les fichiers dans la bonne structure
+- Accès à mon compte GitHub
+- Windows/Mac (précise lequel tu as)
+
+CE QUE JE VEUX QUE TU FASSES :
+
+GUIDE-MOI ÉTAPE PAR ÉTAPE (comme si je n'avais JAMAIS utilisé GitHub) :
+
+1. Comment SUPPRIMER tous les fichiers actuels sur mon GitHub ?
+   (Méthode la plus simple sur GitHub.com)
+
+2. Comment télécharger et installer GitHub Desktop ?
+   (Lien exact + où cliquer)
+
+3. Comment me connecter à GitHub Desktop ?
+   (Captures d'écran ou description précise)
+
+4. Comment cloner mon repo avec GitHub Desktop ?
+   (Chaque clic expliqué)
+
+5. Comment copier-coller mes fichiers du ZIP dans le repo cloné ?
+   (Pour que la structure soit respectée)
+
+6. Comment "commit" et "push" sur GitHub avec GitHub Desktop ?
+   (Boutons exacts à cliquer)
+
+IMPORTANT :
+- Je suis VRAIMENT débutant
+- Explique CHAQUE étape comme si j'avais 10 ans
+- Donne-moi les chemins exacts, les boutons exacts
+- Attends ma confirmation à CHAQUE étape avant de continuer
+
+Commence par l'étape 1 : Comment supprimer tous les fichiers sur GitHub ?
+
+================================================================
+
+PUIS SUIS EXACTEMENT SES INSTRUCTIONS ÉTAPE PAR ÉTAPE.
